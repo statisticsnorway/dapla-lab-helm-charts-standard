@@ -1,6 +1,6 @@
 # jupyter-playground
 
-![Version: 0.17.40](https://img.shields.io/badge/Version-0.17.40-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.17.41](https://img.shields.io/badge/Version-0.17.41-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 Jupyterlab med Python og R og mange vanlige pakker ferdig installert. Passer godt for de som skal lære R og Python uten for mye kompleksitet.
 
@@ -108,7 +108,7 @@ Jupyterlab med Python og R og mange vanlige pakker ferdig installert. Passer god
 | statbankTestBaseUrl | string | `""` |  |
 | statbankTestEncryptUrl | string | `""` |  |
 | tjeneste.image.pullPolicy | string | `"IfNotPresent"` |  |
-| tjeneste.version | string | `"r4.6.0-py313-2026.11.13T09_04Z"` |  |
+| tjeneste.version | string | `"r4.6.0-py313-2026.12.07T12_54Z"` |  |
 | tolerations | list | `[]` |  |
 | userAttributes.environmentVariableName | string | `"OIDC_TOKEN"` |  |
 | userAttributes.userAttribute | string | `"access_token"` |  |

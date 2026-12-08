@@ -1,6 +1,6 @@
 # marimo-dashboard
 
-![Version: 1.1.4](https://img.shields.io/badge/Version-1.1.4-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 1.1.5](https://img.shields.io/badge/Version-1.1.5-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 Dashboards med Marimo notebooks.
 
@@ -100,7 +100,7 @@ Dashboards med Marimo notebooks.
 | tjeneste.githubRepo | string | `""` |  |
 | tjeneste.image.pullPolicy | string | `"IfNotPresent"` |  |
 | tjeneste.startupCommand | string | `"edit"` |  |
-| tjeneste.version | string | `"latest-2026.12.07T11_50Z"` |  |
+| tjeneste.version | string | `"latest-2026.12.08T09_05Z"` |  |
 | tolerations | list | `[]` |  |
 | userAttributes.environmentVariableName | string | `"OIDC_TOKEN"` |  |
 | userAttributes.userAttribute | string | `"access_token"` |  |

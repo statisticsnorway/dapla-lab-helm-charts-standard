@@ -1,6 +1,6 @@
 # vscode
 
-![Version: 0.18.35](https://img.shields.io/badge/Version-0.18.35-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.18.36](https://img.shields.io/badge/Version-0.18.36-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 Minimal VS Code med Python og R. Brukeren kan selv installere pakker etter behov.
 
@@ -102,7 +102,7 @@ Minimal VS Code med Python og R. Brukeren kan selv installere pakker etter behov
 | suvDaplaApiUrl | string | `""` |  |
 | tjeneste.image.pullPolicy | string | `"IfNotPresent"` |  |
 | tjeneste.imageTags."r4.4.0-py313" | string | `"r4.4.0-py313-2026.12.21T02_20Z"` |  |
-| tjeneste.imageTags."r4.6.0-py313" | string | `"r4.6.0-py313-2026.12.21T02_20Z"` |  |
+| tjeneste.imageTags."r4.6.0-py313" | string | `"r4.6.0-py313-2026.12.21T02_21Z"` |  |
 | tjeneste.version | string | `"r4.6.0-py313"` |  |
 | tolerations | list | `[]` |  |
 | userAttributes.environmentVariableName | string | `"OIDC_TOKEN"` |  |

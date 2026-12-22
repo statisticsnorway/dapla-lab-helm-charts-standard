@@ -90,9 +90,9 @@ Verktøy for sesongjustering og tidsserie-analyse utviklet i samarbeid med Euros
 | startupProbe.periodSeconds | int | `10` |  |
 | startupProbe.successThreshold | int | `1` |  |
 | startupProbe.timeoutSeconds | int | `30` |  |
-| tjeneste.pullPolicy | string | `"Always"` |  |
 | tjeneste.imageTags."jd2.2.5" | string | `"jd2.2.5-2026.12.08T09_05Z"` |  |
 | tjeneste.imageTags."jd3.9.0" | string | `"jd3.9.0-2026.12.08T09_04Z"` |  |
+| tjeneste.pullPolicy | string | `"Always"` |  |
 | tjeneste.version | string | `"jd2.2.5"` |  |
 | tolerations | list | `[]` |  |
 | userAttributes.environmentVariableName | string | `"OIDC_TOKEN"` |  |
